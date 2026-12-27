@@ -1,14 +1,13 @@
 {
   "username": "SliyRainbow",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "source": "Public GitHub REST API and public profile contribution calendar",
   "scope": "Languages exclude forks, private repositories and the profile repository. Calendar includes only publicly visible counts.",
-  "public_repos": 3,
+  "public_repos": 4,
   "stars": 4,
   "followers": 5,
-  "contributions": 7,
+  "contributions": 14,
   "calendar": {
-    "2025-12-27": 0,
     "2025-12-28": 0,
     "2025-12-29": 0,
     "2025-12-30": 0,
@@ -372,16 +371,49 @@
     "2026-12-23": 0,
     "2026-12-24": 0,
     "2026-12-25": 0,
-    "2026-12-26": 0
+    "2026-12-26": 5,
+    "2026-12-27": 2
   },
   "languages": [
+    {
+      "name": "Dart",
+      "bytes": 2092249
+    },
     {
       "name": "C#",
       "bytes": 458028
     },
     {
       "name": "HTML",
-      "bytes": 100736
+      "bytes": 102258
+    },
+    {
+      "name": "Kotlin",
+      "bytes": 50873
+    },
+    {
+      "name": "ArkTS",
+      "bytes": 39570
+    },
+    {
+      "name": "Swift",
+      "bytes": 27706
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 20138
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 9468
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 7936
+    },
+    {
+      "name": "Objective-C",
+      "bytes": 38
     }
   ]
 }
