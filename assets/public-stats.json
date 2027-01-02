@@ -1,14 +1,13 @@
 {
   "username": "SliyRainbow",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "source": "Public GitHub REST API and public profile contribution calendar",
   "scope": "Languages exclude forks, private repositories and the profile repository. Calendar includes only publicly visible counts.",
-  "public_repos": 4,
+  "public_repos": 6,
   "stars": 4,
   "followers": 5,
-  "contributions": 116,
+  "contributions": 599,
   "calendar": {
-    "2026-01-02": 0,
     "2026-01-03": 0,
     "2026-01-04": 0,
     "2026-01-05": 0,
@@ -162,7 +161,7 @@
     "2026-06-02": 0,
     "2026-06-03": 0,
     "2026-06-04": 0,
-    "2026-06-05": 0,
+    "2026-06-05": 2,
     "2026-06-06": 0,
     "2026-06-07": 0,
     "2026-06-08": 0,
@@ -369,27 +368,48 @@
     "2026-12-26": 5,
     "2026-12-27": 2,
     "2026-12-28": 0,
-    "2026-12-29": 24,
-    "2026-12-30": 20,
-    "2026-12-31": 21,
-    "2027-01-01": 37
+    "2026-12-29": 76,
+    "2026-12-30": 48,
+    "2026-12-31": 64,
+    "2027-01-01": 207,
+    "2027-01-02": 188
   },
   "languages": [
     {
+      "name": "Java",
+      "bytes": 10552451
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 9337119
+    },
+    {
       "name": "Dart",
-      "bytes": 4570474
+      "bytes": 5122016
+    },
+    {
+      "name": "Vue",
+      "bytes": 4678216
+    },
+    {
+      "name": "PLpgSQL",
+      "bytes": 991051
     },
     {
       "name": "C#",
       "bytes": 458028
     },
     {
-      "name": "HTML",
-      "bytes": 102258
+      "name": "CSS",
+      "bytes": 152094
     },
     {
       "name": "JavaScript",
-      "bytes": 72166
+      "bytes": 145368
+    },
+    {
+      "name": "HTML",
+      "bytes": 102258
     },
     {
       "name": "Kotlin",
@@ -404,12 +424,16 @@
       "bytes": 28225
     },
     {
-      "name": "TypeScript",
-      "bytes": 9419
-    },
-    {
       "name": "PowerShell",
       "bytes": 7936
+    },
+    {
+      "name": "Lua",
+      "bytes": 4858
+    },
+    {
+      "name": "Dockerfile",
+      "bytes": 1020
     },
     {
       "name": "Objective-C",
